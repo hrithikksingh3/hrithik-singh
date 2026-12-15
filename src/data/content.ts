@@ -35,6 +35,15 @@ export const experiments=[
 {name:'AI model gateway',type:'AI infrastructure',status:'Exploration',desc:'Provider-flexible architecture using OpenRouter as a primary gateway with Gemini and paid-provider fallbacks where appropriate.'},
 {name:'Personal knowledge encyclopedia',type:'Digital identity',status:'Building',desc:'A structured, searchable record of engineering work, products, learning and public writing.'},
 {name:'Codersvoice ecosystem',type:'Platform strategy',status:'Ongoing',desc:'Connecting content, resources, digital products, partner operations and experiments under one technology brand.'}
+,
+{name:'Real-Time Wildfire Detector',type:'AI / computer vision experiment',status:'Portfolio experiment',desc:'An exploratory project focused on detecting wildfire conditions from visual or sensor inputs and surfacing timely signals.'},
+{name:'GenAI Content Generation System',type:'Generative AI application',status:'Portfolio experiment',desc:'An experiment exploring generative AI workflows for producing structured content.'},
+{name:'Expense Tracker',type:'Personal finance application',status:'Portfolio experiment',desc:'A practical application concept for recording and reviewing personal expenses.'},
+{name:'E-Commerce Dashboard',type:'Web application',status:'Portfolio experiment',desc:'An administrative dashboard concept for e-commerce operations and data visibility.'},
+{name:'Solar System Journey',type:'Interactive frontend experience',status:'Creative experiment',desc:'An educational visual experience exploring the solar system through an interactive interface.'},
+{name:'Netflix UI Clone',type:'Frontend implementation',status:'Portfolio experiment',desc:'A streaming-platform interface recreation focused on layout, browsing patterns and responsive UI.'},
+{name:'Money Tracker',type:'Personal finance application',status:'Portfolio experiment',desc:'A lightweight money tracking experience for reviewing income and expenses.'},
+{name:'Blog Management System',type:'Full-stack application',status:'Portfolio experiment',desc:'A content management experiment for creating and managing blog posts.'}
 ];
 export const knowledge=[
 {title:'Why background services exist',category:'.NET',desc:'Scheduled tasks, file processing, integrations and long-running jobs that should run independently of an incoming HTTP request.'},
