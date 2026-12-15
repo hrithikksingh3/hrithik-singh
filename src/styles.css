@@ -146,3 +146,12 @@ body{background:#050609;color:#f1f0f8}
  .directory-tools{align-items:flex-start;flex-direction:column}.inline-search,.inline-search input{width:100%}.project-directory{grid-template-columns:1fr}.directory-project{grid-template-columns:100px 1fr}.case-meta{grid-template-columns:1fr}.case-meta>div{border-right:0;border-bottom:1px solid #2b273b}.case-meta>div:last-child{border:0}.case-main{padding:0 15px}.case-aside{order:-1}.aside-sticky{position:static}.product-feature-art{min-height:210px;border-right:0;border-bottom:1px solid #342b49}.product-feature-copy{padding:18px}.experiment-grid,.venture-directory{grid-template-columns:1fr}.brand-hero{grid-template-columns:1fr;padding:19px}.brand-hero>p{grid-column:auto}.ecosystem-flow{grid-template-columns:1fr}.ecosystem-flow>div{border-right:0;border-bottom:1px solid #2c283b;padding:12px 14px}.ecosystem-flow>div:last-child{border:0}.ecosystem-flow svg{right:14px;transform:rotate(90deg)}.knowledge-list article{grid-template-columns:65px 1fr 15px;gap:8px}.research-card{align-items:flex-start;flex-wrap:wrap}.research-status{margin-left:57px}.contact-primary{padding:19px}.contact-primary h2{font-size:30px}.contact-email{font-size:12px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+
+.code-console{position:absolute;right:-24px;top:68px;width:210px;background:#090811f2;border:1px solid #5a4c76;box-shadow:0 16px 50px #000b,0 0 28px #a78aff12;z-index:3;backdrop-filter:blur(12px)}
+.console-head{height:29px;padding:0 10px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #30283f;font:6px var(--mono);letter-spacing:.7px;color:#c6bbd9}
+.console-head i{display:inline-block;width:5px;height:5px;background:#a6f1c9;border-radius:50%;margin-right:6px;box-shadow:0 0 8px #a6f1c9}
+.console-head b{font-weight:400;color:#a78de9}
+.console-body{padding:9px 10px 10px;display:grid;gap:5px}
+.console-body>div{display:flex;gap:10px;font:7px/1.35 var(--mono);color:#cfc8db;white-space:nowrap}
+.console-body em{font-style:normal;color:#655c78}.console-body i{font-style:normal;color:#bd9eff}.console-body strong{font-weight:500;color:#e7d8ff}.console-body u{text-decoration:none;color:#a8e6d2}
+@media(max-width:760px){.code-console{right:-7px;top:30px;width:158px;transform:scale(.88);transform-origin:top right}.console-body{gap:4px}.console-body>div{font-size:6px}}
